@@ -1,0 +1,17 @@
+# Windows metadata files
+*.Zone.Identifier
+*:Zone.Identifier
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE specific
+.claude/
+
+# Large video files - remove if you want to include them
+*.mp4
+
+# Optional: Exclude CSV files if they're too large
+# *.csv
